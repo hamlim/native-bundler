@@ -16,7 +16,7 @@
     "@native-bundler/core": "0.0.6-alpha.8"
   },
   "devDependencies": {
-    "@babel/cli": "7.0.0",
+    "@babel/cli": "8.1.8",
     "@babel/preset-env": "7.0.0"
   },
   "gitHead": "cbe3615c49436c33e8bf4b382c869a1de663e0ea"
